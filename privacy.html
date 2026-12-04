@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<!-- Ohpyo Go Privacy Policy — প্রকাশের জন্য তৈরি খসড়া (4 Dec 2026)
+     বাকি শুধু দুটো জিনিস বসানো: December 4, 2026 আর ohpyo.support@proton.me
+     (মালিক ohpyo.support@gmail.com খুলছেন — ঠিকানাটা নিশ্চিত হলেই বসবে)।
+     তারপর এই ফাইলটা ohpyo-go-site-এ privacy.html হিসেবে গিয়ে
+     ohpyo-go.pages.dev/privacy-তে প্রকাশিত হবে। এখনো প্রকাশিত নয়। -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ohpyo Go — Privacy Policy</title>
+<meta name="description" content="Ohpyo Go privacy policy. Your data stays on your phone.">
+<link rel="icon" type="image/png" href="logo.png">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: linear-gradient(160deg, #17122b 0%, #241547 55%, #2d1b5e 100%);
+    color: #f2eefc; min-height: 100vh; padding: 32px 16px 48px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .logo { width: 64px; height: 64px; border-radius: 16px; display: block; margin-bottom: 16px; box-shadow: 0 8px 28px rgba(124,58,237,.45); }
+  h1 { font-size: 28px; margin-bottom: 6px; }
+  .updated { color: #a793d9; font-size: 14px; margin-bottom: 24px; }
+  h2 { font-size: 19px; margin: 26px 0 10px; }
+  p, li { font-size: 15.5px; line-height: 1.7; color: #e6defc; }
+  ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 6px 0; }
+  a { color: #c9bdf0; }
+  .foot { margin-top: 36px; font-size: 13.5px; color: #a793d9; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <img class="logo" src="logo.png" alt="Ohpyo Go logo">
+  <h1>Ohpyo Go Privacy Policy</h1>
+  <p class="updated">Last updated: December 4, 2026</p>
+
+  <p>Ohpyo Go is a privacy-first web browser for Android. Our guiding principle is simple: <b>your data stays on your phone.</b> Ohpyo Go has no user accounts, no analytics, no advertising SDKs, and no telemetry. We do not collect, sell, or share your personal information, because the app is built so that your information never reaches us.</p>
+
+  <h2>Information stored on your device</h2>
+  <p>Ohpyo Go stores the following <b>only on your device</b>, under your control:</p>
+  <ul>
+    <li><b>Browsing history, bookmarks, open tabs, and downloads list</b> — stored locally so the browser can restore your session. You can clear any of it at any time from Settings, including a one-tap "Clear all data" and a panic exit.</li>
+    <li><b>Saved passwords</b> — encrypted on-device with AES-256-GCM using the Android Keystore. Passwords are never transmitted to us or to any server.</li>
+    <li><b>Site permissions and settings</b> — your per-site choices (for example location, camera, microphone, JavaScript, ad blocking, user agent) are stored locally.</li>
+    <li><b>Saved pages, screenshots, and downloaded files</b> — stored in your device's storage at your request.</li>
+  </ul>
+  <p>Private tabs are never written to disk: private-tab addresses are not saved, private-tab downloads do not remain in the downloads list after the app restarts, and private tabs block screenshots and screen recording.</p>
+
+  <h2>Information that leaves your device</h2>
+  <p>Ohpyo Go sends data off your device only when you ask it to, and only to the destination you chose:</p>
+  <ul>
+    <li><b>Websites you visit</b> receive the normal requests any browser makes. Websites can see the IP address of your connection unless you use Ohpyo Cloak (below).</li>
+    <li><b>Ohpyo Cloak (Tor mode):</b> when enabled, your browsing — including searches, downloads, weather, news, and scores — is routed through the Tor network so websites see a Tor relay address, never your real IP address.</li>
+    <li><b>Search:</b> if you use Ohpyo Search, your query is sent to the Ohpyo Search service, which forwards it to its search-results provider solely to fetch your results. Our service does not log or store your queries, does not tie them to you or your IP address, and keeps no search history; identical results may be reused from a short-lived in-memory cache (30 minutes) that holds no identity information. Result thumbnails are served through our service so image hosts do not see your IP address; thumbnails may be cached at the network edge for up to a day. If you choose another search engine, your query goes to that provider under its own privacy policy.</li>
+    <li><b>Weather, news, and scores:</b> these features fetch public data (for example weather data from Open-Meteo). In Cloak mode these requests also go through Tor.</li>
+    <li><b>QR code scanning</b> is decoded entirely on your device. Camera images are never uploaded.</li>
+  </ul>
+  <p>We operate no account system and keep no server-side logs of your browsing or your searches.</p>
+
+  <h2>Permissions and why the app asks for them</h2>
+  <ul>
+    <li><b>Internet / Network state</b> — to load web pages and detect connectivity.</li>
+    <li><b>Camera</b> — only when you scan a QR code or a website you visit requests camera access (you are asked first, per site).</li>
+    <li><b>Microphone</b> — only when a website you visit requests it (you are asked first, per site).</li>
+    <li><b>Location (fine/coarse)</b> — only when a website you visit requests it, or for local weather if you enable it. You are asked first, per site.</li>
+    <li><b>Notifications</b> — for download progress and similar app notifications you enable.</li>
+    <li><b>Foreground service</b> — so downloads and background audio playback can continue while you use other apps.</li>
+    <li><b>Wake lock / Modify audio settings</b> — so background audio playback can continue reliably while you use other apps.</li>
+    <li><b>Install packages</b> — only when you open an APK file you downloaded and choose to install it. Android asks you first, and Ohpyo Go shows a guide dialog before opening the installer. Nothing is installed silently.</li>
+    <li><b>Boot completed</b> — to restore scheduled app functions after a restart.</li>
+  </ul>
+  <p>No permission is used for advertising, tracking, or profiling. There is no content filtering: websites load as they are.</p>
+
+  <h2>Children</h2>
+  <p>Ohpyo Go is a general-purpose browser and is not directed at children. Because we collect no personal information from anyone, we collect none from children either.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be posted at this address with a new "Last updated" date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:ohpyo.support@proton.me">ohpyo.support@proton.me</a></p>
+
+  <p class="foot"><a href="/">← Back to Ohpyo Go</a></p>
+</div>
+</body>
+</html>
