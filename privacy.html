@@ -1,43 +1,27 @@
 <!DOCTYPE html>
-<!-- Ohpyo Go Privacy Policy — প্রকাশের জন্য তৈরি খসড়া (4 Dec 2026)
-     বাকি শুধু দুটো জিনিস বসানো: December 4, 2026 আর ohpyo.support@proton.me
-     (মালিক ohpyo.support@gmail.com খুলছেন — ঠিকানাটা নিশ্চিত হলেই বসবে)।
-     তারপর এই ফাইলটা ohpyo-go-site-এ privacy.html হিসেবে গিয়ে
-     ohpyo-go.pages.dev/privacy-তে প্রকাশিত হবে। এখনো প্রকাশিত নয়। -->
+<!-- Ohpyo Go Privacy Policy — প্রকাশের জন্য তৈরি খসড়া v3 (25 Dec 2026 হালনাগাদ)
+     এখনো প্রকাশিত নয়। প্রকাশের আগে গেট:
+     1) gl বিল্ডে ip-api https ফিক্স (+ CNN RSS http যাচাই) শেষ হতে হবে,
+     2) [CONTACT_EMAIL]-এ কাজের ঠিকানা বসাতে হবে (ohpyo.support@proton.me
+        suspended — ওটা বসানো যাবে না),
+     3) [LAST_UPDATED_DATE]-এ প্রকাশের তারিখ বসাতে হবে।
+     তারপর এই ফাইল ohpyo-go-site-এ privacy.html হিসেবে গিয়ে
+     ohpyo-go.pages.dev/privacy-তে প্রকাশিত হবে। -->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ohpyo Go — Privacy Policy</title>
-<meta name="description" content="Ohpyo Go privacy policy. Your data stays on your phone.">
+<meta name="description" content="Ohpyo Go privacy policy. What stays on your phone, and what leaves it — in plain language.">
 <link rel="icon" type="image/png" href="logo.png">
-<style>
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    background: linear-gradient(160deg, #17122b 0%, #241547 55%, #2d1b5e 100%);
-    color: #f2eefc; min-height: 100vh; padding: 32px 16px 48px;
-  }
-  .wrap { max-width: 720px; margin: 0 auto; }
-  .logo { width: 64px; height: 64px; border-radius: 16px; display: block; margin-bottom: 16px; box-shadow: 0 8px 28px rgba(124,58,237,.45); }
-  h1 { font-size: 28px; margin-bottom: 6px; }
-  .updated { color: #a793d9; font-size: 14px; margin-bottom: 24px; }
-  h2 { font-size: 19px; margin: 26px 0 10px; }
-  p, li { font-size: 15.5px; line-height: 1.7; color: #e6defc; }
-  ul { padding-left: 22px; margin: 8px 0; }
-  li { margin: 6px 0; }
-  a { color: #c9bdf0; }
-  .foot { margin-top: 36px; font-size: 13.5px; color: #a793d9; }
-</style>
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <div class="wrap">
   <img class="logo" src="logo.png" alt="Ohpyo Go logo">
   <h1>Ohpyo Go Privacy Policy</h1>
-  <p class="updated">Last updated: December 4, 2026</p>
-
-  <p>Ohpyo Go is a privacy-first web browser for Android. Our guiding principle is simple: <b>your data stays on your phone.</b> Ohpyo Go has no user accounts, no analytics, no advertising SDKs, and no telemetry. We do not collect, sell, or share your personal information, because the app is built so that your information never reaches us.</p>
-
+  <p class="updated">Last updated: [LAST_UPDATED_DATE]</p>
+  <p>Ohpyo Go is a privacy-first web browser for Android. It has no user accounts and no advertising SDKs, and we do not sell your personal information. Most of what you do in Ohpyo Go — your history, bookmarks, tabs and saved passwords — stays on your phone. Some features, described honestly below, do contact outside services: search, search suggestions, weather, news and live scores. This policy explains exactly what leaves your device, where it goes, and how to turn it off.</p>
   <h2>Information stored on your device</h2>
   <p>Ohpyo Go stores the following <b>only on your device</b>, under your control:</p>
   <ul>
@@ -46,43 +30,42 @@
     <li><b>Site permissions and settings</b> — your per-site choices (for example location, camera, microphone, JavaScript, ad blocking, user agent) are stored locally.</li>
     <li><b>Saved pages, screenshots, and downloaded files</b> — stored in your device's storage at your request.</li>
   </ul>
-  <p>Private tabs are never written to disk: private-tab addresses are not saved, private-tab downloads do not remain in the downloads list after the app restarts, and private tabs block screenshots and screen recording.</p>
-
+  <p>Private tabs are designed to leave no browsing record: private-tab addresses are not saved to history, private tabs are not restored after the app restarts, and private tabs block screenshots and screen recording.</p>
   <h2>Information that leaves your device</h2>
-  <p>Ohpyo Go sends data off your device only when you ask it to, and only to the destination you chose:</p>
+  <p>Like any browser, Ohpyo Go makes network requests. The ones below are the complete picture — nothing else is sent.</p>
   <ul>
-    <li><b>Websites you visit</b> receive the normal requests any browser makes. Websites can see the IP address of your connection unless you use Ohpyo Cloak (below).</li>
-    <li><b>Ohpyo Cloak (Tor mode):</b> when enabled, your browsing — including searches, downloads, weather, news, and scores — is routed through the Tor network so websites see a Tor relay address, never your real IP address.</li>
-    <li><b>Search:</b> if you use Ohpyo Search, your query is sent to the Ohpyo Search service, which forwards it to its search-results provider solely to fetch your results. Our service does not log or store your queries, does not tie them to you or your IP address, and keeps no search history; identical results may be reused from a short-lived in-memory cache (30 minutes) that holds no identity information. Result thumbnails are served through our service so image hosts do not see your IP address; thumbnails may be cached at the network edge for up to a day. If you choose another search engine, your query goes to that provider under its own privacy policy.</li>
-    <li><b>Weather, news, and scores:</b> these features fetch public data (for example weather data from Open-Meteo). In Cloak mode these requests also go through Tor.</li>
+    <li><b>Websites you visit</b> receive the normal requests any browser makes. Websites can see the IP address of your connection unless you use Ohpyo Cloak (below). Your internet provider can also see which sites you connect to in normal mode.</li>
+    <li><b>Search:</b> in normal mode, <b>Google is the default search engine</b>. Your search query is sent to Google and is handled under Google's privacy policy. You can change the search engine at any time in Settings — DuckDuckGo, Ohpyo Search and others are available. If you use Ohpyo Search, your query is sent to the Ohpyo Search service, which forwards it to its search-results provider solely to fetch your results; our service does not log or store your queries, does not tie them to you or your IP address, and keeps no search history. Identical results may be reused from a short-lived in-memory cache (30 minutes) that holds no identity information, and result thumbnails are served through our service so image hosts do not see your IP address. Whichever engine you choose, your query goes to that provider under its own privacy policy.</li>
+    <li><b>Search suggestions:</b> suggestions are <b>on by default</b> in normal tabs. While you type in the address or search box, what you have typed so far is sent to your chosen search provider (Google by default) to fetch suggestions — before you press search. You can turn suggestions off in Settings at any time. In private tabs, suggestions are off by default and have their own separate setting.</li>
+    <li><b>Weather and your location:</b> the weather card uses <b>Open-Meteo</b>. If you allow location access for weather, your <b>precise GPS coordinates are sent to Open-Meteo</b> to fetch your local forecast and air quality. This is optional: you can deny the permission and pick a city instead, in which case only that city's coordinates are sent. Location is never used for advertising or tracking.</li>
+    <li><b>News, live scores and country detection (automatic fetching):</b> the home-screen news and live-score cards fetch public data automatically when the home screen loads — news headlines from public RSS feeds of news publishers, and football scores from <b>ESPN</b>. To show news for your country, the app also asks <b>ip-api</b> which country your connection is in; ip-api sees your IP address, as any server you connect to does. These providers receive normal request information (such as your IP address) but no account or identity information from us. You can turn the home-screen cards off in Settings.</li>
+    <li><b>Background live-score updates:</b> if background live-score updates are enabled, the app periodically contacts ESPN for score updates even when you are not using the app, so it can notify you about matches. This background polling is fully off in Cloak mode.</li>
+    <li><b>Ohpyo Cloak (Tor mode):</b> when Cloak is enabled, your browsing is routed through the <b>Tor network</b>, so websites see a Tor relay address instead of your real IP address, and search switches to <b>DuckDuckGo</b>. Cloak is designed to fail closed: if Tor is not ready, Cloak requests are blocked rather than sent directly. Weather, news and scores fetched in Cloak mode also go through Tor.</li>
+    <li><b>Voice search:</b> if you use voice search, your speech is handled by your device's speech-recognition service, which may send audio to its own provider under its own privacy policy.</li>
     <li><b>QR code scanning</b> is decoded entirely on your device. Camera images are never uploaded.</li>
   </ul>
   <p>We operate no account system and keep no server-side logs of your browsing or your searches.</p>
-
+  <h2>Ad blocking and its limits</h2>
+  <p>Ohpyo Go blocks many ads and trackers on websites. Honest limit: ads that YouTube and Facebook serve from inside their own services cannot be blocked this way, because they arrive from the same place as the content itself. No browser can honestly promise to remove those.</p>
   <h2>Permissions and why the app asks for them</h2>
   <ul>
     <li><b>Internet / Network state</b> — to load web pages and detect connectivity.</li>
     <li><b>Camera</b> — only when you scan a QR code or a website you visit requests camera access (you are asked first, per site).</li>
     <li><b>Microphone</b> — only when a website you visit requests it (you are asked first, per site).</li>
-    <li><b>Location (fine/coarse)</b> — only when a website you visit requests it, or for local weather if you enable it. You are asked first, per site.</li>
-    <li><b>Notifications</b> — for download progress and similar app notifications you enable.</li>
-    <li><b>Foreground service</b> — so downloads and background audio playback can continue while you use other apps.</li>
+    <li><b>Location (fine/coarse)</b> — only when a website you visit requests it (you are asked first, per site), or for local weather if you enable it (see "Weather and your location" above).</li>
+    <li><b>Notifications</b> — for download progress, live-score alerts and similar app notifications you enable.</li>
+    <li><b>Foreground service</b> — so downloads, background audio playback and live-score updates can continue while you use other apps.</li>
     <li><b>Wake lock / Modify audio settings</b> — so background audio playback can continue reliably while you use other apps.</li>
     <li><b>Install packages</b> — only when you open an APK file you downloaded and choose to install it. Android asks you first, and Ohpyo Go shows a guide dialog before opening the installer. Nothing is installed silently.</li>
     <li><b>Boot completed</b> — to restore scheduled app functions after a restart.</li>
   </ul>
   <p>No permission is used for advertising, tracking, or profiling. There is no content filtering: websites load as they are.</p>
-
   <h2>Children</h2>
-  <p>Ohpyo Go is a general-purpose browser and is not directed at children. Because we collect no personal information from anyone, we collect none from children either.</p>
-
+  <p>Ohpyo Go is a general-purpose browser and is not directed at children.</p>
   <h2>Changes to this policy</h2>
   <p>If this policy changes, the updated version will be posted at this address with a new "Last updated" date.</p>
-
   <h2>Contact</h2>
-  <p>Questions about this policy: <a href="mailto:ohpyo.support@proton.me">ohpyo.support@proton.me</a></p>
-
-
+  <p>Questions about this policy: <b><a href="mailto:[CONTACT_EMAIL]">[CONTACT_EMAIL]</a></b></p>
 </div>
 </body>
 </html>
